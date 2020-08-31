@@ -36,12 +36,12 @@ for i in range(1,len(result) - 1):
 ```
 #filtrandos os valores das colunas "Responsavel pelo registro" e "Data do evento"
 colunas = ["Responsavel pelo registro", "Data do evento"]
-bio1.select_columns(columns_list)
+bio1.select_columns(colunas)
 
 #filtrando a linha de acordo com a coluna "Numero do registro no portal" com o valor de "262289"
 coluna = "Numero do registro no portal"
 valor = "262289"
-bio1.filter_rows(column, value)
+bio1.filter_rows(coluna, valor)
 
 #acessando os valores filtrados
 bio1.filtered_data
