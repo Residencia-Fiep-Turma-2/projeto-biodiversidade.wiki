@@ -1,3 +1,3 @@
 Welcome to the projeto-biodiversidade wiki!
 
-* [Informações sobre o Projeto-Biodiversidade](Projeto Biodiversidade)
+* [Informações sobre o Projeto-Biodiversidade](Projeto-Biodiversidade)
