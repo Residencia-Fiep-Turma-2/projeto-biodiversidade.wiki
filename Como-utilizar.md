@@ -48,14 +48,12 @@ bio1.filted_data
 
 #resetando os valores filtrados (limpando a .filted_data)
 bio1.reset_filtered_data()
-
 ```
 
 ## Funcionalidade para checar a longitude e latitude corresponde com a localização
 
 ```
 bio1.verifica_lat_long()
-
 ```
 
 ## Funcionalidade para exportar para .csv
