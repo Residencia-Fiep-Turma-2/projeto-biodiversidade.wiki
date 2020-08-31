@@ -10,4 +10,5 @@ Projeto-biodiversidade é um pacote desenvolvido em Python para avaliar a qualid
 * Média de dados faltantes por coluna
 * Identificação de nível taxonômico por ocorrência
 * Filtros por colunas e por linhas
-* Função para avaliar se a informação de longitude e latitude corresponde com a informação presente na localização
+* Avaliar se a informação de longitude e latitude corresponde com a informação presente na localização
+* Exportar para .csv
