@@ -44,9 +44,9 @@ valor = "262289"
 bio1.filter_rows(column, value)
 
 #acessando os valores filtrados
-bio1.filted_data
+bio1.filtered_data
 
-#resetando os valores filtrados (limpando a .filted_data)
+#resetando os valores filtrados (limpando a .filtered_data)
 bio1.reset_filtered_data()
 ```
 
