@@ -1,7 +1,5 @@
 Informações básicas do projeto
 
-- [O que é?](#o-que-e)
-- [Principais features](#principais-features)
 
 # O que é?
 
