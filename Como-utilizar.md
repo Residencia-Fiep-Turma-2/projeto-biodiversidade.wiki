@@ -43,11 +43,22 @@ coluna = "Numero do registro no portal"
 valor = "262289"
 bio1.filter_rows(column, value)
 
+#acessando os valores filtrados
+bio1.filter_data
+
 ```
 
 ## Funcionalidade para checar a longitude e latitude corresponde com a localização
 
 ```
 bio1.verifica_lat_long()
+
+```
+
+## Funcionalidade para exportar para .csv
+
+```
+#Será exportado os valores que foram filtrados e salvos no bio1.filter_data
+bio1.export_csv("path")
 
 ```
