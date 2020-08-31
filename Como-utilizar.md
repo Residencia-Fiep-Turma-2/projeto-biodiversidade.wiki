@@ -1,14 +1,14 @@
 # Importando o pacote
 
 ```
-import exercicio_biodiversidade as eb
+from pkg_biodiversidade import Bio
 ```
 
 # Instanciando a classe
 Para instanciar a classe, é preciso passar o caminho do arquivo que vai ser analisado
 
 ```
-bio1 = eb.Bio("path/file.csv")
+bio1 = Bio.Bio("path/file.csv")
 ```
 
 # Funcionalidades
