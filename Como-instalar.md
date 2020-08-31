@@ -2,11 +2,11 @@
 
 O código fonte está disponível no [GitHub](https://github.com/Residencia-Fiep-Turma-2/projeto-biodiversidade)
 
-Instaladores binários para a última versão lançada estão disponíveis no [Python package index](https://test.pypi.org/project/exercicio-biodiversidade/)
+Instaladores binários para a última versão lançada estão disponíveis no [Python package index](https://test.pypi.org/project/pkg-biodiversidade/)
 
 ```
 # PyPI
-pip install -i https://test.pypi.org/simple/ exercicio-biodiversidade
+pip install -i https://test.pypi.org/simple/ pkg-biodiversidade
 ```
 
 # Dependências
