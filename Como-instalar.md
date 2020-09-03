@@ -6,7 +6,7 @@ Instaladores binários para a última versão lançada estão disponíveis no [P
 
 ```
 # PyPI
-pip install -i https://test.pypi.org/simple/ pkg-biodiversidade
+pip install -i https://test.pypi.org/simple/ pkg-biodiversidade==2.0.0
 ```
 
 # Dependências
