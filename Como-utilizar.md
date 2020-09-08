@@ -4,11 +4,17 @@
 from pkg_biodiversidade import Bio
 ```
 
-# Instanciando a classe
+# Instanciando a classe sem pandas
 Para instanciar a classe, é preciso passar o caminho do arquivo que vai ser analisado
 
 ```
 bio1 = Bio.Bio("path/file.csv")
+```
+# Instanciando a classe com pandas
+Para instanciar a classe, é preciso passar o caminho do arquivo que vai ser analisado e o atributo "pandas"
+
+```
+bio1 = Bio.Bio("path/file.csv", "pandas")
 ```
 
 # Funcionalidades
@@ -31,7 +37,7 @@ for i in range(1,len(result) - 1):
     print("Nível taxônomico registro " + str(i) + " - " + result[i])
 ```
 
-## Filtros por linhas e colunas
+## Filtros por linhas e colunas sem o pandas
 
 ```
 #filtrandos os valores das colunas "Responsavel pelo registro" e "Data do evento"
@@ -48,6 +54,13 @@ bio1.filtered_data
 
 #resetando os valores filtrados (limpando a .filtered_data)
 bio1.reset_filtered_data()
+```
+## Filtros por colunas com o pandas
+
+```
+coluna = ["Nivel taxonomico"]
+bio.select_columns_pandas(coluna)
+print(bio.filtered_data)
 ```
 
 ## Funcionalidade para checar a longitude e latitude corresponde com a localização
@@ -104,6 +117,26 @@ def teste():
 
 def main():
     teste()
+
+if __name__ == "__main__":
+    main() 
+
+```
+
+## Exemplo utilizando pandas
+
+__exemplo.py__
+```
+from pkg_biodiversidade import Bio
+
+def testePandas():
+    bio = Bio.Bio("pkg/data/test3.csv","pandas")
+    columns_list = ["Nivel taxonomico"]
+    bio.select_columns_pandas(columns_list)
+    print(bio.filtered_data)
+
+def main():
+    testePandas()
 
 if __name__ == "__main__":
     main() 
