@@ -17,5 +17,11 @@ pip install -i https://test.pypi.org/simple/ pkg-biodiversidade==3.0.0
 pip install opencage
 ```
 
+* [Pandas](https://pandas.pydata.org/docs/getting_started/index.html#getting-started)
+
+```
+pip install pandas
+```
+
 
 
