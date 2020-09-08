@@ -73,7 +73,7 @@ bio1.verifica_lat_long()
 
 ```
 #Será exportado os valores que foram filtrados e salvos no bio1.filter_data
-bio1.export_csv("path")
+bio1.write_csv("path")
 ```
 
 # Exemplo completo
